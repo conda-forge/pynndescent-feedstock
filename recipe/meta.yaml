@@ -1,5 +1,5 @@
 {% set name = "pynndescent" %}
-{% set version = "0.8.0" %}
+{% set version = "0.8.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 1b14a80c4c02b4d737cf72bcd08a518d474d870507230af6cfa875589ac1970f
+  sha256: 98948cccf3dae8664b026cf95c457e45eb71e8dff813117cc45472a8f75a5601
 
 build:
   number: 0
